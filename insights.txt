@@ -1,0 +1,4 @@
+1. Sales show a steady upward trend across the months, indicating consistent business growth.
+2. The region with the highest sales performance is clearly visible in the bar chart—showing stronger demand in that area.
+3. Sales by category reveal which product group drives the most revenue, with one category dominating the donut chart.
+4. Combining monthly, regional, and category insights highlights seasonal patterns and customer preferences.
